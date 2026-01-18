@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Job Application Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-container">
+    <h1>Job Application Form</h1>
+    <p>Please fill in the details below</p>
+
+    <form>
+        <!-- Full Name -->
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your full name" required>
+
+        <!-- Email -->
+        <label>Email Address</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <!-- Phone -->
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Enter your phone number" required>
+
+         <!-- Resume/CV -->
+        <label>File/Document</label>
+        <input type="file">
+
+
+        <!-- Position -->
+        <label>Position Applying For</label>
+        <select required>
+            <option value="">Select position</option>
+            <option>Python Developer</option>
+            <option>Web Developer</option>
+            <option>Data Analyst</option>
+        </select>
+
+        <!-- Skills -->
+        <label>Skills</label>
+        <div class="checkbox-group">
+            <label><input type="checkbox"> Python</label>
+            <label><input type="checkbox"> HTML & CSS</label>
+            <label><input type="checkbox"> JavaScript</label>
+        </div>
+
+        <!-- Cover Letter -->
+        <label>Cover Letter</label>
+        <textarea rows="4" placeholder="Write a short message"></textarea>
+
+        <!-- Submit -->
+        <button type="submit">Apply Now</button>
+    </form>
+</div>
+
+</body>
+</html>
